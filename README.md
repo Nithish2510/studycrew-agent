@@ -110,4 +110,3 @@ python -m unittest discover -s tests -v
 ## Safe-use limits
 
 StudyCrew is an educational prototype. Local models can make mistakes, retrieved notes can be incomplete, and citation checks can miss unsupported wording. It does not verify answers against an external authority, grade students, or make decisions about people. Avoid sending private notes to a remote model endpoint. See [design](docs/design.md), [prompt safety](docs/prompt-safety.md), and [known limits](docs/limits.md).
-
